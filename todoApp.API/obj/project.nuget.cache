@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "gPR5s5i6xWj7A0+Bbt5YO3Xba+tGE+jxx8bfLaNj1aIcAc7n5416glE9G/G6kWoyt7yiMvOp0ipVeOAoMRk/eQ==",
+  "success": true,
+  "projectFilePath": "/Users/sortizs/Source/todoApp/todoApp.API/todoApp.API.csproj",
+  "expectedPackageFiles": [
+    "/Users/sortizs/.nuget/packages/microsoft.aspnetcore.openapi/7.0.20/microsoft.aspnetcore.openapi.7.0.20.nupkg.sha512",
+    "/Users/sortizs/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "/Users/sortizs/.nuget/packages/microsoft.openapi/1.4.3/microsoft.openapi.1.4.3.nupkg.sha512",
+    "/Users/sortizs/.nuget/packages/swashbuckle.aspnetcore/6.5.0/swashbuckle.aspnetcore.6.5.0.nupkg.sha512",
+    "/Users/sortizs/.nuget/packages/swashbuckle.aspnetcore.swagger/6.5.0/swashbuckle.aspnetcore.swagger.6.5.0.nupkg.sha512",
+    "/Users/sortizs/.nuget/packages/swashbuckle.aspnetcore.swaggergen/6.5.0/swashbuckle.aspnetcore.swaggergen.6.5.0.nupkg.sha512",
+    "/Users/sortizs/.nuget/packages/swashbuckle.aspnetcore.swaggerui/6.5.0/swashbuckle.aspnetcore.swaggerui.6.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Application/CQRS/" />
+    <Folder Include="Application/DTOs/" />
+    <Folder Include="Application/MediatR/" />
+    <Folder Include="Application/Services/" />
+    <Folder Include="Application/Validators/" />
+    <Folder Include="Domain/Enums/" />
+    <Folder Include="Domain/Exceptions/" />
+    <Folder Include="Domain/Interfaces/" />
+    <Folder Include="Infrastructure/" />
+    <Folder Include="Infrastructure/EF Core/" />
+    <Folder Include="Infrastructure/Migrations/" />
+    <Folder Include="Infrastructure/Repositories/" />
+  </ItemGroup>
+
+</Project>
